@@ -1,0 +1,19 @@
+body{
+    background-image:url('duckhunt-bg-4k.png');
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    cursor:url('target.png'),auto;
+    
+}
+@font-face{
+    font-family:gameFont;
+    src:url('game-font.otf');
+
+}
+#score{
+    font-size:30px;
+    font-family:gameFont;
+    color:white;
+}
